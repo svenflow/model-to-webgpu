@@ -4,13 +4,7 @@ Convert any ML model into a standalone browser project with hand-written WGSL co
 
 ## Install
 
-As a [Claude Code skill](https://skills.sh):
-
-```bash
-npx skills add svenflow/model-to-webgpu
-```
-
-Or clone the repo directly:
+Clone the repo:
 
 ```bash
 git clone https://github.com/svenflow/model-to-webgpu.git
